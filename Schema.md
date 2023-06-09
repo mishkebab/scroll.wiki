@@ -105,4 +105,39 @@
 + `belongs_to user`
 + `belongs_to direct_messages` 
 
+## `channels`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`    | text    | not null, indexed, unique |
+| `workspace_id`    | bigint    | not null, indexed, foreign key |
+| `owner_id`    | bigint    | not null, indexed, foreign key |
+| `description`    | string    |  |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `name, unique:true`
++ index on `workspace_id`
++ `workspace_id` references `workspaces`
++ `has_many messages, as messageable`
++ `has_many users, through: channel_subscriptions`
++ `belongs to workspace`
++ `belongs to owner`
+
+## `channel_subscriptions`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer    | not null, primary key          |
+| `user_id`         | bigint    | not null, indexed, foreign key |
+| `channel_id`| bigint   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `user_id`
++ index on `channel_id`
++ `user_id` references `users`
++ `channel_id` references `channels`
++ `belongs_to user`
++ `belongs_to channel` 
+
 
