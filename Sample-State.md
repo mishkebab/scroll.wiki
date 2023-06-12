@@ -3,30 +3,36 @@
     users: {
       1: {
         id: 1,
-        username: "yanrivera",
-        email: "yanrivera@gmail.com"
+        display_name: "hermione",
+        full_name: "Hermione Granger"
+        title: "Student"
+        email: "hermionegranger@gmail.com"
       },
       2: {
         id: 2,
-        username: "johndoe",
-        email: "johndoe@gmail.com"
+        display_name: "snape",
+        full_name: "Severus Snape"
+        title: "Professor of Potions"
+        email: "severussnape@gmail.com"
       },
       3: {
         id: 3,
-        username: "cocolopez",
-        email: "cocolopez@gmail.com"
+        display_name: "dumbledore",
+        full_name: "Albus Percival Wulfric Brian Dumbledore"
+        title: "Headmaster"
+        email: "dumbledore@gmail.com"
       }
     },
     workspaces: {
       1: {
         id: 1,
-        name: "App Academy",
-        ownerId: 1
+        name: "Hogwarts",
+        ownerId: 3
       },
       2: {
         id: 2,
-        name: "SF Hikers",
-        ownerId: 2
+        name: "Muggle World",
+        ownerId: 1
       }
     },
     workspaceSubscriptions: {
@@ -65,21 +71,21 @@
       1: {
 	id: 1,
 	authorId: 1,
-	content: "We has so much fun yesterday!",
+	content: “Are you sure that’s a real spell? Well, it’s not very good, is it?”
         messageableType: "directMessage",
         messageableId: 1
 	},
       2: {
 	id: 2,
 	authorId: 2,
-	content: "Wow!",
+	content: "Obviously...",
         messageableType: "directMessage",
         messageableId: 1
       },
       3: {
         id: 3,
 	authorId: 3,
-	content: "What's up?",
+	content: "Alas! Earwax",
         messageableType: "channel",
         messageableId: 1
       }
@@ -124,10 +130,10 @@
     channels: {
       1: {
         id: 1,
-        name: "golden-gate-announcements",
+        name: "potions-class",
         ownerId: 2,
         workspaceId: 1,
-        description: "Lectures: https://github.com/appacademy"
+        description: "Learn how to bottle fame, brew glory, and even stopper death"
       }
     },
     channelSubscriptions: {
