@@ -5,22 +5,22 @@
       1: {
         id: 1,
         display_name: "hermione",
-        full_name: "Hermione Granger"
-        title: "Student"
+        full_name: "Hermione Granger",
+        title: "Student",
         email: "hermionegranger@gmail.com"
       },
       2: {
         id: 2,
         display_name: "snape",
-        full_name: "Severus Snape"
-        title: "Professor of Potions"
+        full_name: "Severus Snape",
+        title: "Professor of Potions",
         email: "severussnape@gmail.com"
       },
       3: {
         id: 3,
         display_name: "dumbledore",
-        full_name: "Albus Percival Wulfric Brian Dumbledore"
-        title: "Headmaster"
+        full_name: "Albus Percival Wulfric Brian Dumbledore",
+        title: "Headmaster",
         email: "dumbledore@gmail.com"
       }
     },
