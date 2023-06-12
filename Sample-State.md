@@ -72,7 +72,7 @@
       1: {
 	id: 1,
 	authorId: 1,
-	content: “Are you sure that’s a real spell?”
+	content: “Are you sure that’s a real spell?”,
         messageableType: "directMessage",
         messageableId: 1
 	},
