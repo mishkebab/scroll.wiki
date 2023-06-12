@@ -3,8 +3,10 @@
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `id`              | bigint   | not null, primary key     |
+| `display_name`        | string    |  |
+| `full_name`        | string    | not null |
+| `title`        | string    | not null |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -27,7 +29,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
 | `name`               | string    | not null, indexed, unique                       |
-| `owner_id`           | integer   | not null, indexed, foreign key |
+| `owner_id`           | bigint   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -44,7 +46,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
-| `workspace_id`    | integer   | not null, indexed, foreign key |             
+| `workspace_id`    | bigint   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -58,7 +60,7 @@
 ## `messages`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | bigint   | not null, primary key          |
 | `content`         | text      | not null, indexed, foreign key |
 | `author_id`       | bigint    | not null, indexed, foreign key |             
 | `messageable_id`  | bigint    | indexed                        |
@@ -77,7 +79,7 @@
 ## `direct_messages`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | bigint   | not null, primary key          |
 | `workspace_id`    | bigint    | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -92,7 +94,7 @@
 ## `direct_message_subscriptions`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer    | not null, primary key          |
+| `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
 | `direct_message_id`| bigint   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
@@ -108,7 +110,7 @@
 ## `channels`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | bigint   | not null, primary key          |
 | `name`    | text    | not null, indexed, unique |
 | `workspace_id`    | bigint    | not null, indexed, foreign key |
 | `owner_id`    | bigint    | not null, indexed, foreign key |
@@ -127,7 +129,7 @@
 ## `channel_subscriptions`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `id`              | integer    | not null, primary key          |
+| `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
 | `channel_id`| bigint   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
