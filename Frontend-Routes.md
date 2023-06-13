@@ -1,9 +1,9 @@
 * `/`
   * `HomePage`
     * `NavBar`
-* `/signin#/signin`
+* `/login`
   * `SigninForm`
-* `/get-started#/createnew`
+* `/signup`
   * `SignupForm`
 * `/client/:clientId`
   * `Welcome`
