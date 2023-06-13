@@ -20,5 +20,12 @@
 * `PATCH /api/messages` - edits a message (only by author)
 * `DELETE /api/messages` - deletes a message (only by author)
 
+### direct_messages
+* `GET /api/direct_message` - returns direct messages of current user in current workspace
+* `POST /api/direct_messages` - creates a new direct message
 
+### channels
+* `GET /api/channels` - returns channels of workspace 
+* `POST /api/channels` - creates new channels (only by admin/owner of workspace)
+* `PATCH /api/channels` - edits a channel (only admin/owner can edit name/description)
 
