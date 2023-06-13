@@ -15,7 +15,7 @@
 * `/client/:clientId/:workspaceId`
   * `Workspace`
     * `SideBar`
-* `/client/:clientId/:workspaceId/:channelId
+* `/client/:clientId/:workspaceId/:channelId`
   * `Chat`
     * `TextBox`
 * `/client/:clientId/:workspaceId/:conversationId`
