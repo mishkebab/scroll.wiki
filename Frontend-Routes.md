@@ -1,14 +1,14 @@
 * `/`
   * `HomePage`
     * `NavBar`
-* `/signin#/signin
+* `/signin#/signin`
   * `SigninForm`
-* `/get-started#/createnew
-  * SignupForm
+* `/get-started#/createnew`
+  * `SignupForm`
 * `/client/:clientId`
   * `Welcome`
     * `NavBar`
-* `/client/:clientId/get-started/landing
+* `/client/:clientId/get-started/landing`
   * `CreateNewWorkspaceLanding`
 * `/client/:clientId/set-team-name`
   * `CreateNewWorkspace`
