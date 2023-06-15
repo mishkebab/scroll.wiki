@@ -1,6 +1,6 @@
 #  Feature List
 
-XX, a Slack clone, is a messaging application that allows users from a workspace to communicate with each other through direct messages or through channels, and organizes these conversations.
+MagicLink, a Slack clone, is a messaging application that allows users from a workspace to communicate with each other through direct messages or through channels, and organizes these conversations.
 
 ### 1. Hosting (06/16, 0.5 days)
 
