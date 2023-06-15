@@ -4,10 +4,10 @@ Welcome to the slack-fullstack wiki!
 
 Project Live Link
 
-[Features](https://github.com/mishkebab/slack-fullstack/wiki/Features)
++ [Features](https://github.com/mishkebab/slack-fullstack/wiki/Features)
 
-[Schema](https://github.com/mishkebab/slack-fullstack/wiki/Schema)
++ [Schema](https://github.com/mishkebab/slack-fullstack/wiki/Schema)
 
-[Frontend Routes](https://github.com/mishkebab/slack-fullstack/wiki/Frontend-Routes)
++ [Frontend Routes](https://github.com/mishkebab/slack-fullstack/wiki/Frontend-Routes)
 
-[Backend Routes](https://github.com/mishkebab/slack-fullstack/wiki/Backend-Routes)
++ [Backend Routes](https://github.com/mishkebab/slack-fullstack/wiki/Backend-Routes)
