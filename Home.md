@@ -1,6 +1,6 @@
-Welcome to the slack-fullstack wiki!
+Welcome to the MagicLink wiki! MagicLink is a clone of Slack.com - a collaborative communication platform that brings teams together through real-time messaging. 
 
-# Slack Design Documents 
+# MagicLink Design Documents 
 
 Project Live Link
 
