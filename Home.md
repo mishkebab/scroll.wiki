@@ -2,7 +2,7 @@ Welcome to the MagicLink wiki! MagicLink is a clone of Slack.com - a collaborati
 
 # MagicLink Design Documents 
 
-Project Live Link
+[Live Link](https://misha-scroll-a1d0e552b8c2.herokuapp.com/)
 
 + [Features](https://github.com/mishkebab/slack-fullstack/wiki/Features)
 
